@@ -1,0 +1,135 @@
+/* some colors you may find useful:
+  #115ff4
+  #060ce9
+  #28a200
+  #8d2ab5
+  #74119c */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #3F80F7;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-top: 1em;
+}
+
+button {
+  background-color: #8d2ab5;
+  color: white;
+  padding: 0.7em 2em;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: none;
+  margin: 1em auto;
+  display: block;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #9e30ca;
+}
+
+.loader {
+  width: 150px;
+  display: none;
+  margin: 0 auto;
+}
+
+.d-block {
+  display: block;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Reset + base */
+table {
+  width: 90%;
+  border-collapse: collapse;
+  background-color: #115ff4;
+  color: white;
+  font-family: 'Copse', serif;
+  table-layout: fixed;
+  margin: 3em auto
+}
+
+/* Category headers */
+th {
+  background-color: #060ce9;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 15px 10px;
+  border: 3px solid white;
+  text-align: center;
+}
+
+/* Category title class (extra emphasis) */
+.category-title {
+  letter-spacing: 1px;
+}
+
+/* Question cells */
+td {
+  background-color: #115ff4;
+  border: 3px solid white;
+  height: 90px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 1.5rem;
+  padding: 15px 10px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+td img {
+  width: 40px;
+}
+
+/* Hover effect */
+td:hover {
+  background-color: #060ce9;
+  /* transform: scale(1.03); */
+}
+
+/* Disable hover once answered */
+td:contains("answered") {
+  cursor: default;
+}
+
+.answered {
+  background-color: #28a200;
+  pointer-events: none;
+}
+
+/* Loading state (optional) */
+.loading td {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  td {
+    font-size: 1.2rem;
+    height: 70px;
+  }
+
+  th {
+    font-size: 0.9rem;
+  }
+}
